@@ -1,0 +1,24 @@
+id,nome_eng_categoria,nome_ita_categoria
+0,toys,giocattoli
+1,gardening,giardinaggio
+2,furniture,mobili
+3,housewares,articoli per la casa
+4,food,alimentari
+5,fashion,moda
+6,health and beauty,salute e bellezza
+7,pets,animali
+8,electronics,elettronica
+9,sports and leisure,sport e tempo libero
+10,baby products,articoli per l'infanzia
+11,gift ideas,idee regalo
+12,books,libri
+13,industrial products,prodotti industriali
+14,automotive,automobile
+15,music,musica
+16,travel,viaggi
+17,stationery,cartoleria
+18,party supplies,articoli per feste
+19,construction,edilizia
+20,art,arte
+21,security,sicurezza
+22,category unavailable,categoria non disponibile
